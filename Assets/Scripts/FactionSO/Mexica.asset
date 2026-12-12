@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: Mexica
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 20
+  isEuropean: 0
+  flagIcon: {fileID: 21300000, guid: c33e655eff544fcab876b1a7981a14e1, type: 3}
+  shieldIcon: {fileID: 21300000, guid: c33e655eff544fcab876b1a7981a14e1, type: 3}
+  unitIcon: {fileID: 0}
+  townIcon: {fileID: 21300000, guid: aaa65d817ed7486aaccb500934513f7d, type: 3}
+  isTropicalNatives: 1
+  leaderSprite: {fileID: 21300000, guid: e8695988174448dbbd7b6e8199f14777, type: 3}
+  leaderName: "Moctezuma II"
+  tradeGoods: 0000000003000000
+  specialistJobs: 060000000e000000
+  rivalNation: "Tlaxcalteca"
+  stance: High
+  preferredTerrain: 040000000200000007000000
+  leaderSummary: "Moctezuma II was the Mexica tlatoani at the arrival of Cortes in 1519. The city icon uses masonry buildings, twin temple shrines, canals and chinampa gardens."
+  preferredTerrainLabel: "Plain, Prairie, Swamp"

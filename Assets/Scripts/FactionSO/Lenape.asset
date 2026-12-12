@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: Lenape
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 17
+  isEuropean: 0
+  flagIcon: {fileID: 21300000, guid: c7a5abdc140d42659fd88f8422c0510d, type: 3}
+  shieldIcon: {fileID: 21300000, guid: c7a5abdc140d42659fd88f8422c0510d, type: 3}
+  unitIcon: {fileID: 0}
+  townIcon: {fileID: 21300000, guid: 48a7fe3f5de54bf991d7168ea075a624, type: 3}
+  isTropicalNatives: 0
+  leaderSprite: {fileID: 21300000, guid: ed24c4da845f492495b68f3581f61bba, type: 3}
+  leaderName: "Tamanend"
+  tradeGoods: 0000000004000000
+  specialistJobs: 060000000f000000
+  rivalNation: "Susquehannock"
+  stance: Low
+  preferredTerrain: 0200000004000000
+  leaderSummary: "Tamanend was a Lenape village sachem documented in late seventeenth-century Pennsylvania. He was not a king ruling all Lenape communities."
+  preferredTerrainLabel: "Broadleaf Forest, Mixed Forest, Prairie"
